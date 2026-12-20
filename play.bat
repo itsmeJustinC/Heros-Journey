@@ -1,3 +1,3 @@
 @echo off
-.\.venv\Scripts\python.exe another_test.py
+.\.venv\Scripts\python.exe main.py
 pause
